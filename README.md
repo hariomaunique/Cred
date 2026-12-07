@@ -4,14 +4,14 @@
 
 **Simple, Fast, Encrypted Multi-User Desktop Credential Manager for Windows**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/YOUR_USERNAME/Cred/releases/latest)
-[![Version](https://img.shields.io/badge/Version-v1.0.0-2563EB?style=for-the-badge)](https://github.com/YOUR_USERNAME/Cred/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/hariomaunique/cred/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-2563EB?style=for-the-badge)](https://github.com/hariomaunique/cred/releases/latest)
 [![Encryption](https://img.shields.io/badge/Encryption-AES--256--GCM-16A34A?style=for-the-badge)](#security--privacy)
 [![Offline First](https://img.shields.io/badge/Storage-100%25%20Local-0F172A?style=for-the-badge)](#security--privacy)
 
 <br />
 
-[**Download Latest `Cred.exe`**](https://github.com/YOUR_USERNAME/Cred/releases/latest) · [View Changelog](./CHANGELOG.md) · [Report an Issue](https://github.com/YOUR_USERNAME/Cred/issues)
+[**Download Latest `Cred.exe`**](https://github.com/hariomaunique/cred/releases/latest) · [View Changelog](./CHANGELOG.md) · [Report an Issue](https://github.com/hariomaunique/cred/issues)
 
 </div>
 
@@ -45,7 +45,7 @@ Most password managers feel bloated or force your data onto third-party cloud se
 
 ## Download & Quick Start
 
-1. Go to [**Releases**](https://github.com/YOUR_USERNAME/Cred/releases/latest) and download **`Cred.exe`** (portable Windows 64-bit executable — no installation required).
+1. Go to [**Releases**](https://github.com/hariomaunique/cred/releases/latest) and download **`Cred.exe`** (portable Windows 64-bit executable — no installation required).
 2. Double-click `Cred.exe` to launch.
 3. On first launch, create your **Owner Profile** and set a strong **Master Password**.
 4. Add your **Password Types** (e.g., `L1`, `L2`, `P1`) and start organizing your accounts in the **Vault**.
