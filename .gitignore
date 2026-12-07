@@ -1,0 +1,6 @@
+# Keep executables out of git history (upload Cred.exe to GitHub Releases instead)
+*.exe
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
